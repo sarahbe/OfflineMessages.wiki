@@ -13,6 +13,7 @@ Messaging Module:
 5- Only first 10 characters are shown for each message.  
 6- When the recipient opens a message, read date will be set.  
  ![](https://github.com/sarahbe/OfflineMessages/blob/master/setDate.png)  
-7- 
+7- When a user sends a message, the system first checks if this user is blocked by the recipient. 
+If he is blocked, the message will not be sent, and _**no**_ warning will be given
 
  

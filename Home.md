@@ -1,1 +1,2 @@
-Welcome to the OfflineMessages wiki!
+Web API for sending and receiving offline messages. 
+

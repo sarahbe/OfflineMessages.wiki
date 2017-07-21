@@ -20,8 +20,8 @@ If he is blocked, the message will not be sent, and _**no**_ warning will be giv
 All exceptions are caught and redirected to a general handler, after that only a provided message will be shown to the user.   
 
 ### Architecture and used libraries:  
-1- the system is built according to testable and secure layer architercture.   
+1- the system is built according to testable and secure layer architecture.   
 2- dependency injection was done using Unity library.   
 3- Model Factory pattern was used in order to reshape the response object returned to the client.   
-4- API help page configuration was done to help show the available services. 
-5- 
+4- API help page configuration was done to help show the available services.   
+5- Authentication was done using Owin and identity. 

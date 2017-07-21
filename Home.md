@@ -24,5 +24,5 @@ All exceptions are caught and redirected to a general handler, after that only a
 2- dependency injection was done using Unity library.   
 3- Model Factory pattern was used in order to reshape the response object returned to the client.   
 4- API help page configuration was done to help show the available services.   
-https://github.com/sarahbe/OfflineMessages/blob/master/helppage.PNG   
+![](https://github.com/sarahbe/OfflineMessages/blob/master/helppage.PNG   )  
 5- Authentication was done using Owin and identity. 
